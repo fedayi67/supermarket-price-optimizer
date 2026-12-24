@@ -1,0 +1,29 @@
+{
+ "weekly_profit_today": 47361.059665168716,
+ "weekly_profit_new": 48503.59176747744,
+ "gain_pct": 2.4123871179955625,
+ "gain_low": 1.6596492486693404,
+ "gain_high": 3.0369660662682025,
+ "basket_change_pct": 0.0,
+ "raise_everything_gain_pct": 24.935934867322285,
+ "raise_everything_basket_pct": 9.98777613370201,
+ "average_own_elasticity": -2.6012027648224416,
+ "rows": 106139,
+ "stores": 83,
+ "weeks": 121,
+ "mistakes": {
+  "fixed_margin_at_limit": 11,
+  "valley_curves": 4,
+  "wape_random_split": 0.3450900418984371,
+  "wape_time_split": 0.3844882395611897,
+  "range_too_narrow_by": 5.502559642470828
+ },
+ "simulated_shops": {
+  "best_possible": 4.767057303319676,
+  "plan": 3.1377664880277534,
+  "no_safety_rules": 3.254639942723036,
+  "each_alone": 1.0578115575273044,
+  "promised": 3.4962302750713095,
+  "own_error": 0.1601417895249207
+ }
+}

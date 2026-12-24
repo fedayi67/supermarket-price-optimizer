@@ -1,0 +1,17 @@
+test,method,promised,judged
+"chosen on early weeks, judged on later",Full method,2.699,1.202
+"chosen on early weeks, judged on later",Without the safety rules,3.592,3.258
+"chosen on early weeks, judged on later",Without shrinking either,2.283,1.08
+"chosen on early weeks, judged on later",Each product on its own,1.056,4.022
+"chosen on later weeks, judged on early",Full method,2.95,3.844
+"chosen on later weeks, judged on early",Without the safety rules,3.723,1.412
+"chosen on later weeks, judged on early",Without shrinking either,2.775,0.783
+"chosen on later weeks, judged on early",Each product on its own,3.045,0.067
+"chosen on odd months, judged on even",Full method,2.075,2.972
+"chosen on odd months, judged on even",Without the safety rules,2.253,3.219
+"chosen on odd months, judged on even",Without shrinking either,1.052,2.783
+"chosen on odd months, judged on even",Each product on its own,1.499,1.687
+"chosen on even months, judged on odd",Full method,3.32,2.81
+"chosen on even months, judged on odd",Without the safety rules,3.886,1.7
+"chosen on even months, judged on odd",Without shrinking either,3.384,2.89
+"chosen on even months, judged on odd",Each product on its own,2.701,0.124

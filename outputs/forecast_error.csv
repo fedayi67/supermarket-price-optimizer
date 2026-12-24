@@ -1,0 +1,6 @@
+,weeks 101-120,weeks 121-140,weeks 141-160,all
+Price model,0.3535,0.4008,0.3838,0.3799
+Price model without shrinking,0.3527,0.4036,0.3845,0.3809
+Same model without prices,0.4405,0.4723,0.4735,0.4619
+Average for same deal status,0.4428,0.4591,0.4788,0.4594
+Average of last 8 weeks,0.5592,0.6617,0.5299,0.5887

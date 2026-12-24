@@ -1,0 +1,12 @@
+product,price_now,cost,price_new,change_pct,rerun_low,rerun_high,agreement,different_prices,verdict,own_elasticity,own_low,own_high
+Tropicana Premium 64 oz,2.9554,2.0591,2.9554,0.0,2.7661,2.9179,0.984,10,Keep: little to gain,-2.4763,-2.803,-2.2152
+Tropicana Premium 96 oz,4.6095,3.3853,4.6095,0.0,4.5565,4.9776,0.846,10,Keep: evidence not clear,-1.9038,-2.2983,-1.6175
+Florida's Natural 64 oz,2.8701,1.969,2.8701,0.0,2.5831,2.9456,0.858,11,Keep: evidence not clear,-2.8384,-3.2944,-2.378
+Tropicana 64 oz,2.581,1.7276,2.581,0.0,2.3546,2.8254,0.598,9,Keep: evidence not clear,-2.9607,-3.595,-2.3985
+Minute Maid 64 oz,2.5067,1.7992,2.5067,0.0,2.4012,2.6266,,12,Keep: little to gain,-2.7976,-3.1661,-2.4507
+Minute Maid 96 oz,4.2921,2.9858,4.2921,0.0,4.2305,4.7213,0.868,10,Keep: evidence not clear,-2.0992,-2.3369,-1.9196
+Citrus Hill 64 oz,2.4308,1.7744,2.4308,0.0,2.2331,2.6739,0.518,12,Keep: evidence not clear,-3.3506,-4.2846,-2.6328
+Tree Fresh 64 oz,2.2575,1.4434,2.2575,0.0,2.0831,2.4832,0.726,11,Keep: evidence not clear,-2.651,-3.151,-1.8059
+Florida Gold 64 oz,1.8471,1.6253,2.0318,10.0,1.9354,2.0318,1.0,11,"Raise, then test further",-3.6156,-4.0369,-3.2669
+Dominick's 64 oz,1.7751,1.2041,1.6047,-9.5981,1.5976,1.6331,1.0,11,Lower,-2.8467,-3.3779,-2.4892
+Dominick's 128 oz,3.4145,2.5392,3.7559,10.0,3.7559,3.7559,1.0,9,"Raise, then test further",-1.0733,-1.2635,-0.9372
