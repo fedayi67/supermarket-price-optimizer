@@ -2,7 +2,7 @@
 
 Which prices should a supermarket change, and which should it leave alone? This project learns from 106,139 real weekly sales records of 11 orange juice products in 83 stores, then suggests prices and says how sure it is.
 
-I first worked on price optimization with a team during an internship. **This is new code on public data.** It contains no company code, data or results.
+I built my first price optimizer at an e-commerce company. **This is new code on public data.** It contains no company code, data or results.
 
 **[Try the price simulator](https://fedayi67.github.io/supermarket-price-optimizer/)**: move a price and watch sales and profit change.
 
