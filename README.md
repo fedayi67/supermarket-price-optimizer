@@ -4,7 +4,7 @@ Which prices should a supermarket change, and which should it leave alone? This 
 
 I first worked on price optimization with a team during an internship. **This is new code on public data.** It contains no company code, data or results.
 
-**Try it:** open `docs/index.html` in a browser. Move a price and watch sales and profit change.
+**[Try the price simulator](https://fedayi67.github.io/supermarket-price-optimizer/)**: move a price and watch sales and profit change.
 
 ## Results
 
